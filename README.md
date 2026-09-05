@@ -45,8 +45,39 @@ to Google Sheets.
 - Indoor GPS accuracy (commonly 10-50m) can occasionally cause false
   rejections near the radius boundary.
 
-## Team
+## 👥 Team
 
-- [Suhail Akthar S M] — Computer vision engine (face detection, matching, liveness)
-- [Hariharan R] — Frontend, camera UI, PWA
-- [Devendiran K] — Backend, Firebase, geolocation, PIN system, Sheets integration
+| Member                | Contribution                                                           |
+| --------------------- | ---------------------------------------------------------------------- |
+| **Suhail Akthar S M** | Computer Vision Engine — Face Detection, Face Matching & Liveness      |
+| **Hariharan R**       | Frontend, Camera UI & PWA                                              |
+| **Devendiran K**      | Backend, Firebase, Geolocation, PIN System & Google Sheets Integration |
+
+---
+
+## 📸 Project Screenshots
+
+### 1. Home / Landing Page
+
+<p align="center">
+   <img width="1195" height="704" alt="image" src="https://github.com/user-attachments/assets/dce565a5-523f-44f1-9ad6-eb1894fd6996" />
+</p>
+
+### 2. Teacher Dashboard
+
+<p align="center">
+   <img width="1202" height="705" alt="image" src="https://github.com/user-attachments/assets/aa8e3466-14e1-418a-908b-2fd9f090bd2f" />
+</p>
+
+### 3. Face Capturing
+
+<p align="center">
+  <img width="1200" height="706" alt="image" src="https://github.com/user-attachments/assets/095ee42e-1ceb-46c8-b72c-2efbff01b738" />
+</p>
+
+### 4. Student Dashboard
+
+<p align="center">
+  <img width="1196" height="356" alt="image" src="https://github.com/user-attachments/assets/460d8b27-b464-47e2-8e45-4bea99d968e0" />
+  <img width="1202" height="390" alt="image" src="https://github.com/user-attachments/assets/baab0e34-1b12-4abe-bf9d-74eaec886a14" />
+</p>
